@@ -1,0 +1,40 @@
+# Arch Linux Installation & System Administration
+
+## Project Overview
+This project documents my installation and configuration of Arch Linux. The goal was to gain hands-on experience with Linux system administration, package management, user account configuration, and basic system security.
+
+## Technologies & Tools
+- Arch Linux
+- Pacman Package Manager
+- Linux Command Line (CLI)
+ 
+## Implementation
+
+### 1. Operating System Installation
+- Installed Arch Linux.
+- Completed initial system configuration.
+- Configured the operating system for daily use.
+
+### 2. User and Administrative Configuration
+- Configured administrative access.
+- Created a standard user account.
+- Configured appropriate user permissions.
+
+### 3. Package Management
+- Installed essential system packages using Pacman.
+- Managed software packages through the command line.
+
+### 4. Firewall Configuration
+- Configured a basic firewall.
+- Established basic network traffic filtering rules.
+
+## Skills Demonstrated
+- Linux System Administration
+- User and Permission Management
+- Package Management
+- Basic Network Security
+- Command-Line Administration
+- Technical Documentation
+
+## What I Learned
+Gained hands-on experience installing Linux, managing users and permissions, installing software packages, configuring basic firewall rules, and documenting system administration procedures.
